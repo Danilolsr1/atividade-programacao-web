@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>vendas</title>
+
+</head>
+<link rel="stylesheet" href="codigoaula.css">
+
+<body>
+    <div class="container"></div>
+
+    <h2>Cadastro de Vendas</h2>
+
+    <input type="text" id="vendedor" placeholder="Nome do vendedor">
+
+    <input type="number" id="valor" placeholder="Valor da venda">
+
+
+    <button class="btn-cadastrar" onclick="cadastrarVenda()">Cadastrar</button>
+
+    <button class="btn-remover" onclick="removerUltimo()">Remover Último</button>
+
+    <button class="btn-remover" onclick="limparTudo()">Limpar Tudo</button>
+
+    <h3>Status de Vendas</h3>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>id</th>
+                <th>Vendedor</th>
+                <th>Valor</th>
+                <th>Desconto</th>
+                <th>Valor Total</th>
+                <th>Data</th>
+                <th>acoes</th>
+            </tr>
+        </thead>
+        <tbody id="tabela"></tbody>
+    </table>
+
+    <script src="codigoaula.js"></script>
+
+</body>
+
+</html>
